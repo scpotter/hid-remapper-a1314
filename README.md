@@ -6,7 +6,7 @@ I considered a keyboard with built in remapping like a QMK, but settled on a ded
 
 ## Shortcuts
 
-Caps Lock switches between two modes. The A1314's Caps Lock light is on in **Excel mode**. Caps Lock itself never reaches the laptop, so typing is never in capitals unless Shift is held.
+Caps Lock switches between two modes. The A1314's Caps Lock light is on in **Excel mode**. Caps Lock itself never reaches the laptop, so typing is never in capitals unless Shift is held or the laptop Caps Lock is pressed.
 
 ### Both modes
 
