@@ -1,0 +1,562 @@
+{
+    "expressions" : [
+        "0x000700e3 input_state_binary 0x000700e7 input_state_binary max 0x000700e1 input_state_binary 0x000700e5 input_state_binary max mul 0x00070022 input_state_binary mul 2000 recall not mul",
+        "1000 recall 0x000700e3 input_state_binary 0x000700e7 input_state_binary max 0x0007002b input_state_binary mul max 0x000700e3 input_state_binary 0x000700e7 input_state_binary max mul dup 1000 store 0x000700e3 input_state_binary 0x000700e7 input_state_binary max 0x00070014 input_state_binary mul max 4000 recall 0x000700e2 input_state_binary 0x000700e6 input_state_binary max 0x00070050 input_state_binary 0x0007004f input_state_binary max 0x00070052 input_state_binary max 0x00070051 input_state_binary max 0x0007002a input_state_binary max mul max 0x000700e2 input_state_binary 0x000700e6 input_state_binary max mul dup 4000 store not 0x000700e2 input_state_binary 0x000700e6 input_state_binary max mul max",
+        "3000 recall 0x000700e3 input_state_binary 0x000700e7 input_state_binary max 2000 recall not 0x00070050 input_state_binary 0x0007004f input_state_binary max 0x0007002a input_state_binary max 0x00070022 input_state_binary 0x000700e1 input_state_binary 0x000700e5 input_state_binary max mul max mul 2000 recall 0x00070017 input_state_binary mul max mul max 0x000700e3 input_state_binary 0x000700e7 input_state_binary max mul dup 3000 store not 0x000700e3 input_state_binary 0x000700e7 input_state_binary max mul 1000 recall not mul 0x00070014 input_state_binary not mul 0x000700e2 input_state_binary 0x000700e6 input_state_binary max 0x00070050 input_state_binary 0x0007004f input_state_binary max 0x00070052 input_state_binary max 0x00070051 input_state_binary max 0x0007002a input_state_binary max mul max",
+        "0x000700e3 input_state_binary 0x000700e7 input_state_binary max 0x00070014 input_state_binary 0x00070017 input_state_binary 2000 recall mul max mul",
+        "0x00070014 input_state_binary 0x000700e3 input_state_binary 0x000700e7 input_state_binary max not mul",
+        "0x000700e3 input_state_binary 0x000700e7 input_state_binary max 2000 recall not mul",
+        "0x00070022 input_state_binary 0x000700e3 input_state_binary 0x000700e7 input_state_binary max 0x000700e1 input_state_binary 0x000700e5 input_state_binary max mul 2000 recall not mul not mul",
+        "0x00070017 input_state_binary 0x000700e3 input_state_binary 0x000700e7 input_state_binary max 2000 recall mul not mul"
+    ],
+    "gpio_debounce_time_ms" : 5,
+    "gpio_output_mode" : 0,
+    "ignore_auth_dev_inputs" : false,
+    "input_labels" : 0,
+    "interval_override" : 0,
+    "macro_entry_duration" : 1,
+    "macros" : [
+        [
+            [
+                "0x000700e1",
+                "0x0007004a"
+            ],
+            [
+                "0x0007004c"
+            ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+    ],
+    "mappings" : [
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30001",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070046"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : -1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30001",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x000700e1"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : -1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30001",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x000700e5"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30002",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x000700e2"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30008",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070017"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x000700e1",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x000700e1"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x000700e5",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x000700e5"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x000700e2",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070073"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x000700e6",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070073"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30003",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x000700e0"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30004",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007003d"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30005",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070014"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30007",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070022"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070039",
+            "sticky" : true,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0xfff50002"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070039",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00000000"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff50002",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00080002"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0xfff30006",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0xfff10003"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0,
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00ff0003",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0xfff10002"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070050",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070050"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007004f",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004f"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070052",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070052"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070051",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x00070051"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007002a",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007002a"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                0
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007002b",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007002b"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070050",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004a"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007004f",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004d"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070052",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004b"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070051",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004e"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007002a",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004c"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                2,
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007002b",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007002b"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070050",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004a"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007004f",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004d"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070052",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004a"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x00070051",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0x0007004d"
+        },
+        {
+            "hold" : false,
+            "layers" : [
+                3
+            ],
+            "scaling" : 1000,
+            "source_port" : 0,
+            "source_usage" : "0x0007002a",
+            "sticky" : false,
+            "tap" : false,
+            "target_port" : 0,
+            "target_usage" : "0xfff20001"
+        }
+    ],
+    "normalize_gamepad_inputs" : true,
+    "our_descriptor_number" : 0,
+    "partial_scroll_timeout" : 1000000,
+    "quirks" : [],
+    "tap_hold_threshold" : 200000,
+    "unmapped_passthrough_layers" : [
+        0,
+        1,
+        2,
+        3
+    ],
+    "version" : 18
+}
