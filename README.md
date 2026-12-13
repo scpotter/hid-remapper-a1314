@@ -1,6 +1,6 @@
 # Mac keyboard shortcuts on Windows using hardware key mapping solution
 
-Unfortunately mac and pc use different keyboard shortcuts for basics like copy and paste, and shortcuts in apps like Excel are even worse. As a long time mac user recently given a locked down windows laptops for work I wanted something better.
+Unfortunately mac and pc use different keyboard shortcuts for basics like copy and paste, and shortcuts in apps like Excel are even worse. As a long time mac user recently given a locked down windows laptop for work I wanted something better.
 
 I considered a keyboard with built in remapping like a QMK, but settled on a dedicated hardware remapper running [HID Remapper](https://github.com/jfedor2/hid-remapper), a really cool project that does all the heavy lifting. I picked up a Raspberry Pi Pico 2 W and paired it to an Apple A1314 Bluetooth keyboard I already had on hand, and worked with Claude to create the mapping (see remap.json). The windows laptop sees a standard HID keyboard and doesn't need software or configuration.
 
