@@ -22,7 +22,7 @@ Caps Lock switches between two modes. The A1314's Caps Lock light is on in **Exc
 | Fn+Delete | forward Delete |
 | Shift with any of these | selects while moving |
 | Cmd+5 | Ctrl+5 (for example browser tab 5) |
-| Eject | Ctrl+Alt+Delete (a macros on its own key; the Option and Fn+Delete route cannot send it) |
+| Eject | Ctrl+Alt+Delete (a macro on its own key; the Option and Fn+Delete route cannot send it) |
 
 ### Text mode (Caps Lock light off, the default)
 
