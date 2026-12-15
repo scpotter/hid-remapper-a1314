@@ -22,6 +22,7 @@ Caps Lock switches between two modes. The A1314's Caps Lock light is on in **Exc
 | Fn+Delete | forward Delete |
 | Shift with any of these | selects while moving |
 | Cmd+5 | Ctrl+5 (for example browser tab 5) |
+| Eject | Ctrl+Alt+Delete (a macros on its own key; the Option and Fn+Delete route cannot send it) |
 
 ### Text mode (Caps Lock light off, the default)
 
@@ -63,4 +64,5 @@ Read these before changing `remap.json`.
 - **Latches (registers 3 and 4)** keep Ctrl off after Cmd+Left, Right or Delete, and Alt off after Option+arrow or Delete, until Cmd or Option is released. Without them the modifier returns while the target key is still releasing.
 - **F24 masks the Alt menu.** The physical Option keys also send the unused F24, so a lone Option tap does not open the Windows menu bar. F24 is not sent with the Cmd+Tab Alt, because it swallows the first Tab.
 - **Shift is passed through by explicit mappings** because expressions read it, and a key an expression reads loses its automatic pass-through. The Cmd+Shift+5 chord cancels Shift with two scaling -1000 mappings.
+- **Eject is a macro.** A single press runs macro 2, which holds Ctrl, Alt and Delete together for four entries. It uses no expression slot. Option+Fn+Delete cannot send Ctrl+Alt+Delete, because the Alt expression turns Alt off for Option+Delete.
 - **Dropped:** AutoSum (Option+= already sends Alt+=).
